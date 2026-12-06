@@ -1,7 +1,7 @@
 <div align="center">
-  <img src="https://github.com/nabiulh.png" alt="Nabiul Hasan" width="140" height="140" style="border-radius: 50%;" />
-  <h1>Nabiul Hasan</h1>
-  <p><strong>Full Stack Developer &amp; Educator</strong></p>
+  <img src="https://github.com/nabiulh.png" alt="Nabiul Hasan (নাবিউল হাসান)" width="140" height="140" style="border-radius: 50%;" />
+  <h1>Nabiul Hasan (নাবিউল হাসান)</h1>
+  <p><strong>Full Stack Developer &amp; Educator • ফুল স্ট্যাক ডেভেলপার ও শিক্ষক</strong></p>
   <p>
     <a href="https://nabiulh.github.io/">Portfolio</a> •
     <a href="https://nabiul.in/">Boighor Digital Library (nabiul.in)</a> •
